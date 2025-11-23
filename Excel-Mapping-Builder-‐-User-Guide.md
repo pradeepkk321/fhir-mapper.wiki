@@ -1,5 +1,3 @@
-# Excel Mapping Builder - User Guide
-
 **Create FHIR mappings in Excel instead of writing JSON!**
 
 ---
