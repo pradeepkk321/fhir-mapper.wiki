@@ -1,7 +1,3 @@
-**Create FHIR mappings in Excel instead of writing JSON!**
-
----
-
 ## Overview
 
 The Excel Mapping Builder allows you to create, edit, and manage FHIR mapping configurations using familiar spreadsheet software instead of editing JSON files. This makes it easier for non-developers to create mappings.
