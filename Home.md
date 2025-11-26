@@ -43,9 +43,12 @@ You can expand the documentation here as pages are added. Suggested structure:
 Real-world examples demonstrating JSON → FHIR transformations and configuration patterns:
 
 - Patient mapping  
-- Encounter mapping  
-- Observation mapping  
-(more pages to be linked as you add them)
+  _Coming soon_
+- Encounter mapping
+  _Coming soon_  
+- Observation mapping 
+  _Coming soon_ 
+(more pages to be linked)
 
 ---
 
