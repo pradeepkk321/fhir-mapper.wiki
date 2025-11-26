@@ -44,10 +44,10 @@ Real-world examples demonstrating JSON → FHIR transformations and configuratio
 
 - Patient mapping  
   _Coming soon_
-- Encounter mapping
-  _Coming soon_  
-- Observation mapping 
-  _Coming soon_ 
+- Encounter mapping   
+  _Coming soon_
+- Observation mapping    
+  _Coming soon_   
 (more pages to be linked)
 
 ---
