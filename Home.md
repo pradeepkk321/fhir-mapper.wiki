@@ -1,3 +1,5 @@
+# FHIR Mapper Core
+
 A declarative, configuration-driven framework for transforming data between custom JSON/POJO formats and HL7 FHIR resources — without writing repetitive Java code.  
 Mappings are defined in JSON or Excel, enabling fast onboarding of new data sources, cleaner transformations, and strong validation built into the engine.
 
@@ -62,12 +64,4 @@ Real-world examples demonstrating JSON → FHIR transformations and configuratio
 If you'd like to report issues, request features, or contribute improvements, please open an issue or PR in the GitHub repository.
 
 ---
-
-<div align="center">
-
-### **Pradeep Kumara Krishnegowda**  
-**Software Engineer**  
-📧 **pradyskumar@gmail.com**
-
-</div>
 
